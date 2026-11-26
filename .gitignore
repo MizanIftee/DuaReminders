@@ -1,0 +1,26 @@
+# macOS and Xcode local state
+.DS_Store
+**/xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Generated build products and installers
+/build/
+/dist/
+DerivedData/
+.build/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.dmg
+*.ipa
+*.log
+
+# Local tools, environment settings, and credentials
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
