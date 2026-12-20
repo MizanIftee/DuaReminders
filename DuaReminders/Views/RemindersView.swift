@@ -1,5 +1,8 @@
 import SwiftUI
 import UserNotifications
+#if os(iOS)
+import UIKit
+#endif
 
 struct RemindersView: View {
     let duas: [Dua]
@@ -72,11 +75,20 @@ struct RemindersView: View {
                     #if os(macOS)
                     Text("Notifications are blocked. Enable them in System Settings → Notifications → DuaRemindersMac.")
                     #else
-                    Text("Notifications are denied for this app in the simulator or on device. You can enable them from Settings if you want reminders to appear.")
+                    Text("Notifications are blocked for Dua Reminders.")
                     #endif
                 }
                 .font(.footnote)
                 .foregroundStyle(Color.themePrimary)
+
+                #if os(iOS)
+                if let settingsURL = URL(string: UIApplication.openNotificationSettingsURLString) {
+                    Link(destination: settingsURL) {
+                        Label("Notification Settings", systemImage: "gearshape")
+                    }
+                    .buttonStyle(.bordered)
+                }
+                #endif
             }
         }
         .padding(18)
@@ -99,6 +111,7 @@ struct RemindersView: View {
                             .font(.footnote)
                             .foregroundStyle(Color.themeMuted)
                     }
+                    .fixedSize(horizontal: false, vertical: true)
                 }
                 .tint(category.tint)
             }
@@ -248,10 +261,11 @@ private struct ReminderTimeRow: View {
                     DatePicker(title, selection: $time, displayedComponents: .hourAndMinute)
                         .datePickerStyle(.compact)
                         .labelsHidden()
+                        .accessibilityLabel("\(title) time")
                     Spacer()
                     Button(action: onTest) {
                         Image(systemName: "bell.badge")
-                            .frame(width: 28, height: 28)
+                            .frame(width: 44, height: 44)
                     }
                     .buttonStyle(.borderless)
                     .help("Send a test notification for this time")

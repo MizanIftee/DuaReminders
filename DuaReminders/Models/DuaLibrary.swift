@@ -3,6 +3,7 @@ import Foundation
 enum DuaLibrary {
     static let all: [Dua] = [
         Dua(
+            id: "mercy-and-direction",
             title: "Give Us Mercy and Sound Direction",
             arabic: "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ",
             transliteration: "Rabbana la tuzigh quloobana ba'da idh hadaytana wa hab lana min ladunka rahmah; innaka antal-Wahhab.",
@@ -13,6 +14,7 @@ enum DuaLibrary {
             reflection: "A foundational dua for steadiness, sincerity, and protection from inward drift."
         ),
         Dua(
+            id: "expand-my-chest",
             title: "Expand My Chest",
             arabic: "رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي",
             transliteration: "Rabbi ishrah li sadri wa yassir li amri.",
@@ -23,6 +25,7 @@ enum DuaLibrary {
             reflection: "Beautiful for moments of pressure, public speaking, study, and emotional tightness."
         ),
         Dua(
+            id: "do-not-leave-me-to-myself",
             title: "Do Not Leave Me to Myself",
             arabic: "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
             transliteration: "Ya Hayyu ya Qayyum, birahmatika astaghith, aslih li sha'ni kullahu wa la takilni ila nafsi tarfata 'ayn.",
@@ -33,6 +36,7 @@ enum DuaLibrary {
             reflection: "A direct plea for inner reform and dependence on Allah instead of ego or weakness."
         ),
         Dua(
+            id: "remove-anxiety-and-sorrow",
             title: "Remove Anxiety and Sorrow",
             arabic: "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ وَالْجُبْنِ وَالْبُخْلِ وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
             transliteration: "Allahumma inni a'udhu bika min al-hammi wal-hazan, wal-'ajzi wal-kasal, wal-jubni wal-bukhl, wa dala'id-dayn wa ghalabatir-rijal.",
@@ -43,6 +47,7 @@ enum DuaLibrary {
             reflection: "One of the most comprehensive daily duas for emotional, practical, and social burdens."
         ),
         Dua(
+            id: "only-you-we-worship",
             title: "Only You We Worship and Seek Help From",
             arabic: "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
             transliteration: "Iyyaka na'budu wa iyyaka nasta'in.",
@@ -53,6 +58,7 @@ enum DuaLibrary {
             reflection: "This is the daily center of reliance, humility, and worship."
         ),
         Dua(
+            id: "when-pain-touches-me",
             title: "When Pain Touches Me",
             arabic: "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
             transliteration: "Anni massaniya d-durru wa anta arhamur-rahimin.",
@@ -63,6 +69,7 @@ enum DuaLibrary {
             reflection: "The dua of Ayyub عليه السلام teaches dignified complaint to Allah without despair."
         ),
         Dua(
+            id: "distress-of-yunus",
             title: "Distress of Yunus",
             arabic: "لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
             transliteration: "La ilaha illa anta subhanaka inni kuntu minaz-zalimin.",
@@ -73,6 +80,7 @@ enum DuaLibrary {
             reflection: "A powerful dua for distress, repentance, and returning to Allah with honesty."
         ),
         Dua(
+            id: "sufficient-for-us-is-allah",
             title: "Sufficient for Us is Allah",
             arabic: "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
             transliteration: "Hasbunallahu wa ni'mal-wakil.",
@@ -83,6 +91,7 @@ enum DuaLibrary {
             reflection: "A short anchor for fear, pressure, and moments when control slips away."
         ),
         Dua(
+            id: "pour-patience-upon-us",
             title: "Pour Patience Upon Us",
             arabic: "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
             transliteration: "Rabbana afrigh 'alayna sabran wa tawaffana muslimin.",
@@ -93,6 +102,7 @@ enum DuaLibrary {
             reflection: "A dua for resilience that keeps the akhirah in view during hardship."
         ),
         Dua(
+            id: "our-lord-forgive-us",
             title: "Our Lord, Forgive Us",
             arabic: "رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ",
             transliteration: "Rabbana innana amanna faghfir lana dhunubana wa qina 'adhaban-nar.",
@@ -103,6 +113,7 @@ enum DuaLibrary {
             reflection: "A simple and complete dua for faith, forgiveness, and salvation."
         ),
         Dua(
+            id: "good-in-this-world-and-next",
             title: "Good in This World and the Next",
             arabic: "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
             transliteration: "Rabbana atina fid-dunya hasanah wa fil-akhirati hasanah wa qina 'adhaban-nar.",
@@ -113,6 +124,7 @@ enum DuaLibrary {
             reflection: "One of the most balanced duas, combining dunya, akhirah, and safety."
         ),
         Dua(
+            id: "comfort-in-spouses-and-children",
             title: "Grant Us From Our Spouses and Children Comfort",
             arabic: "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
             transliteration: "Rabbana hab lana min azwajina wa dhurriyyatina qurrata a'yunin waj'alna lil-muttaqina imama.",
@@ -123,6 +135,7 @@ enum DuaLibrary {
             reflection: "A family-centered dua that ties home life to taqwa and leadership in goodness."
         ),
         Dua(
+            id: "increase-me-in-knowledge",
             title: "Increase Me in Knowledge",
             arabic: "رَبِّ زِدْنِي عِلْمًا",
             transliteration: "Rabbi zidni 'ilma.",
@@ -133,6 +146,7 @@ enum DuaLibrary {
             reflection: "Short, memorable, and perfect for students, work, and lifelong growth."
         ),
         Dua(
+            id: "entrance-of-truth",
             title: "Enter Me by an Entrance of Truth",
             arabic: "رَبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَل لِّي مِن لَّدُنكَ سُلْطَانًا نَّصِيرًا",
             transliteration: "Rabbi adkhilni mudkhala sidqin wa akhrijni mukhraja sidqin waj'al li min ladunka sultanan nasira.",
@@ -143,6 +157,7 @@ enum DuaLibrary {
             reflection: "A dua for transitions, new beginnings, and integrity in movement."
         ),
         Dua(
+            id: "do-not-burden-us",
             title: "Do Not Burden Us Beyond Our Capacity",
             arabic: "رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا",
             transliteration: "Rabbana wa la tuhammilna ma la taqata lana bih, wa'fu 'anna waghfir lana warhamna.",
@@ -153,6 +168,7 @@ enum DuaLibrary {
             reflection: "A deep dua for emotional overwhelm and for Allah's pardon and mercy."
         ),
         Dua(
+            id: "accept-from-us",
             title: "Accept From Us",
             arabic: "رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ",
             transliteration: "Rabbana taqabbal minna innaka antas-Sami'ul-'Alim.",
@@ -163,6 +179,7 @@ enum DuaLibrary {
             reflection: "For sincerity after worship, charity, effort, or any act done for Allah."
         ),
         Dua(
+            id: "join-me-with-the-righteous",
             title: "Join Me With the Righteous",
             arabic: "رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
             transliteration: "Rabbi hab li hukman wa alhiqni bis-salihin.",
@@ -173,6 +190,7 @@ enum DuaLibrary {
             reflection: "A dua for wise living now and righteous company in the end."
         ),
         Dua(
+            id: "forgive-parents-and-believers",
             title: "Forgive Me, My Parents, and the Believers",
             arabic: "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
             transliteration: "Rabbana ighfir li wa liwalidayya wa lil-mu'minina yawma yaqumul-hisab.",
@@ -183,6 +201,7 @@ enum DuaLibrary {
             reflection: "A dua that widens concern beyond the self and keeps the Day of Judgment in sight."
         ),
         Dua(
+            id: "forgive-and-have-mercy",
             title: "My Lord, Forgive and Have Mercy",
             arabic: "رَبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ",
             transliteration: "Rabbi ighfir warham wa anta khayrur-rahimin.",
@@ -193,6 +212,7 @@ enum DuaLibrary {
             reflection: "Short, profound, and suitable for constant repetition."
         ),
         Dua(
+            id: "goodness-to-be-grateful",
             title: "Grant Me Goodness to Be Grateful",
             arabic: "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ",
             transliteration: "Rabbi awzi'ni an ashkura ni'mataka allati an'amta 'alayya wa 'ala walidayya wa an a'mala salihan tardah.",
@@ -203,6 +223,7 @@ enum DuaLibrary {
             reflection: "A dua for gratitude, action, and using blessings well."
         ),
         Dua(
+            id: "protect-us-from-hell",
             title: "Protect Us From Hell",
             arabic: "رَبَّنَا اصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ ۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
             transliteration: "Rabbanasrif 'anna 'adhaba jahannam, inna 'adhabaha kana gharama.",
@@ -213,6 +234,7 @@ enum DuaLibrary {
             reflection: "A serious dua from the عباد الرحمن, keeping salvation central."
         ),
         Dua(
+            id: "refuge-in-perfect-words",
             title: "I Seek Refuge in Perfect Words",
             arabic: "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
             transliteration: "A'udhu bikalimatillahit-tammati min sharri ma khalaq.",
@@ -223,6 +245,7 @@ enum DuaLibrary {
             reflection: "A concise protection dua, often read in the evening or when entering a place."
         ),
         Dua(
+            id: "wellbeing-in-faith-and-body",
             title: "Well-Being in Faith and Body",
             arabic: "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي",
             transliteration: "Allahumma inni as'alukal-'afwa wal-'afiyah fi dini wa dunyaya wa ahli wa mali.",
@@ -233,6 +256,7 @@ enum DuaLibrary {
             reflection: "A balanced dua for protection and wholesome stability across life."
         ),
         Dua(
+            id: "wellbeing-body-hearing-sight",
             title: "Well-Being in Body, Hearing, and Sight",
             arabic: "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لَا إِلَٰهَ إِلَّا أَنْتَ",
             transliteration: "Allahumma 'afini fi badani, Allahumma 'afini fi sam'i, Allahumma 'afini fi basari, la ilaha illa ant.",
@@ -243,6 +267,7 @@ enum DuaLibrary {
             reflection: "A daily reminder to ask for preservation of health and faculties."
         ),
         Dua(
+            id: "keep-my-heart-firm",
             title: "Keep My Heart Firm",
             arabic: "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ",
             transliteration: "Ya Muqallibal-qulub, thabbit qalbi 'ala dinik.",
@@ -253,6 +278,7 @@ enum DuaLibrary {
             reflection: "A beloved prophetic dua for spiritual consistency and fear of deviation."
         ),
         Dua(
+            id: "help-me-remember-and-worship",
             title: "Help Me Remember and Worship You Well",
             arabic: "اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
             transliteration: "Allahumma a'inni 'ala dhikrika wa shukrika wa husni 'ibadatik.",
@@ -263,6 +289,7 @@ enum DuaLibrary {
             reflection: "Excellent after prayers and for anyone wanting more consistency in worship."
         ),
         Dua(
+            id: "guide-us-to-straight-path",
             title: "Guide Us to the Straight Path",
             arabic: "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
             transliteration: "Ihdinas-siratal-mustaqim.",
@@ -273,6 +300,7 @@ enum DuaLibrary {
             reflection: "The daily dua of al-Fatihah, seeking guidance again and again."
         ),
         Dua(
+            id: "we-have-wronged-ourselves",
             title: "We Have Wronged Ourselves",
             arabic: "رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
             transliteration: "Rabbana zalamna anfusana wa illam taghfir lana wa tarhamna lanakunanna minal-khasirin.",
@@ -283,6 +311,7 @@ enum DuaLibrary {
             reflection: "A central dua of repentance, humility, and hope in divine mercy."
         ),
         Dua(
+            id: "in-need-of-your-good",
             title: "I Am in Need of the Good You Send",
             arabic: "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
             transliteration: "Rabbi inni lima anzalta ilayya min khayrin faqir.",
@@ -293,6 +322,7 @@ enum DuaLibrary {
             reflection: "A beautiful dua for provision, openings, and honest dependence on Allah."
         ),
         Dua(
+            id: "have-mercy-on-my-parents",
             title: "Have Mercy on My Parents",
             arabic: "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
             transliteration: "Rabbi irhamhuma kama rabbayani saghira.",
@@ -303,6 +333,7 @@ enum DuaLibrary {
             reflection: "This dua nurtures gratitude, mercy, and dutifulness toward parents."
         ),
         Dua(
+            id: "decide-between-us-in-truth",
             title: "Decide Between Us in Truth",
             arabic: "رَبَّنَا افْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِالْحَقِّ وَأَنتَ خَيْرُ الْفَاتِحِينَ",
             transliteration: "Rabbana iftah baynana wa bayna qawmina bil-haqqi wa anta khayrul-fatihin.",

@@ -5,6 +5,8 @@ enum DuaLibraryChecks {
     static func main() {
         let duas = DuaLibrary.all
         precondition(duas.count == 31, "An existing dua is missing")
+        precondition(Set(duas.map(\.id)).count == duas.count, "Persistent dua IDs must be unique")
+        precondition(duas.allSatisfy { !$0.id.isEmpty }, "Persistent IDs cannot be empty")
         precondition(duas.filter(\.isQuranic).count == 24)
 
         for dua in duas {

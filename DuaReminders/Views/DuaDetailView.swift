@@ -2,6 +2,10 @@ import SwiftUI
 
 struct DuaDetailView: View {
     let dua: Dua
+    var openedFromSearch = false
+
+    @Environment(DuaActivityStore.self) private var activityStore
+    @State private var recordedRead = false
 
     var body: some View {
         ScrollView {
@@ -59,6 +63,16 @@ struct DuaDetailView: View {
             .padding(20)
         }
         .background(Color.themeCanvas.ignoresSafeArea())
+        .toolbar {
+            ToolbarItem(placement: .primaryAction) {
+                BookmarkButton(dua: dua)
+            }
+        }
+        .onAppear {
+            guard !recordedRead else { return }
+            activityStore.recordRead(dua, fromSearch: openedFromSearch)
+            recordedRead = true
+        }
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif

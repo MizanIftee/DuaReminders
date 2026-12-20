@@ -20,12 +20,7 @@ struct QuranicView: View {
                 }
 
                 ForEach(quranicDuas) { dua in
-                    NavigationLink {
-                        DuaDetailView(dua: dua)
-                    } label: {
-                        DuaCardView(dua: dua)
-                    }
-                    .buttonStyle(.plain)
+                    DuaLibraryRow(dua: dua)
                 }
             }
             .padding(20)

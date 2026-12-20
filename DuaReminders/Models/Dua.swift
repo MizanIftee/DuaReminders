@@ -1,7 +1,7 @@
 import Foundation
 
 struct Dua: Identifiable, Hashable {
-    let id = UUID()
+    let id: String
     let title: String
     let arabic: String
     let transliteration: String
@@ -23,6 +23,11 @@ struct Dua: Identifiable, Hashable {
         return query.isEmpty || [title, arabic, transliteration, translation, banglaTranslation, source, reference.detail]
             .contains { $0.localizedCaseInsensitiveContains(query) }
     }
+}
+
+struct DuaDestination: Hashable {
+    let duaID: String
+    var fromSearch = false
 }
 
 enum DuaReference: Hashable {
