@@ -4,14 +4,14 @@ struct QuranicView: View {
     let duas: [Dua]
 
     private var quranicDuas: [Dua] {
-        duas.filter(\.isQuranic)
+        DuaCollection.entries(for: .quranic, in: duas)
     }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
                 VStack(alignment: .leading, spacing: 10) {
-                    Text("Quranic Duas")
+                    Text("Quranic Duas & Recitations")
                         .font(.system(size: 32, weight: .bold, design: .serif))
                         .foregroundStyle(Color.themeInk)
 

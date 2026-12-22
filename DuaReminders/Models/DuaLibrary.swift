@@ -43,7 +43,7 @@ enum DuaLibrary {
             translation: "O Allah, I seek refuge in You from worry and grief, from incapacity and laziness, from cowardice and miserliness, and from the burden of debt and being overpowered by people.",
             banglaTranslation: "হে আল্লাহ, আমি তোমার আশ্রয় চাই দুশ্চিন্তা ও দুঃখ থেকে, অক্ষমতা ও অলসতা থেকে, ভীরুতা ও কৃপণতা থেকে, ঋণের ভার এবং মানুষের দমন-পীড়ন থেকে।",
             reference: .hadith(collection: "Sahih al-Bukhari", book: "Invocations (Kitab ad-Da'awat), Book 80", number: "6369", path: "bukhari:6369"),
-            categories: [.sorrowAnxiety, .wellbeing],
+            categories: [.sorrowAnxiety, .wellbeing, .fearDistress],
             reflection: "One of the most comprehensive daily duas for emotional, practical, and social burdens."
         ),
         Dua(
@@ -76,7 +76,7 @@ enum DuaLibrary {
             translation: "There is no god except You; exalted are You. Indeed, I have been among the wrongdoers.",
             banglaTranslation: "তুমি ছাড়া কোনো উপাস্য নেই। তুমি পবিত্র ও মহান। নিশ্চয়ই আমি জালিমদের অন্তর্ভুক্ত ছিলাম।",
             reference: .quran(surah: "Al-Anbiya", banglaSurah: "আল-আম্বিয়া", chapter: 21, verses: "87"),
-            categories: [.sorrowAnxiety, .heartPurity, .quranic],
+            categories: [.sorrowAnxiety, .heartPurity, .quranic, .fearDistress],
             reflection: "A powerful dua for distress, repentance, and returning to Allah with honesty."
         ),
         Dua(
@@ -87,7 +87,7 @@ enum DuaLibrary {
             translation: "Sufficient for us is Allah, and He is the best Disposer of affairs.",
             banglaTranslation: "আল্লাহই আমাদের জন্য যথেষ্ট, আর তিনি কতই না উত্তম কর্মবিধায়ক ও অভিভাবক।",
             reference: .quran(surah: "Ali 'Imran", banglaSurah: "আলে ইমরান", chapter: 3, verses: "173"),
-            categories: [.sorrowAnxiety, .heartPurity, .quranic],
+            categories: [.sorrowAnxiety, .heartPurity, .quranic, .fearDistress],
             reflection: "A short anchor for fear, pressure, and moments when control slips away."
         ),
         Dua(
@@ -175,8 +175,8 @@ enum DuaLibrary {
             translation: "Our Lord, accept from us. Surely You are the All-Hearing, the All-Knowing.",
             banglaTranslation: "হে আমাদের রব, আমাদের পক্ষ থেকে কবুল করো। নিশ্চয়ই তুমি সর্বশ্রোতা, সর্বজ্ঞ।",
             reference: .quran(surah: "Al-Baqarah", banglaSurah: "আল-বাকারা", chapter: 2, verses: "127"),
-            categories: [.heartPurity, .akhirah, .quranic],
-            reflection: "For sincerity after worship, charity, effort, or any act done for Allah."
+            categories: [.heartPurity, .akhirah, .quranic, .sadaqah],
+            reflection: "Ibrahim and Isma'il prayed for acceptance while raising the Ka'bah's foundations. A general prayer for accepted good deeds, not a prescribed donation formula."
         ),
         Dua(
             id: "join-me-with-the-righteous",
@@ -242,7 +242,7 @@ enum DuaLibrary {
             banglaTranslation: "আল্লাহ যা সৃষ্টি করেছেন তার অনিষ্ট থেকে আমি তাঁর পরিপূর্ণ বাণীসমূহের আশ্রয় চাই।",
             reference: .hadith(collection: "Sahih Muslim", book: "Remembrance, Supplication, Repentance and Seeking Forgiveness, Book 48", number: "2708a", path: "muslim:2708a"),
             categories: [.wellbeing, .sorrowAnxiety],
-            reflection: "A concise protection dua, often read in the evening or when entering a place."
+            reflection: "This report concerns stopping at a place and seeking Allah's protection there; it does not itself prescribe an evening routine."
         ),
         Dua(
             id: "wellbeing-in-faith-and-body",
@@ -318,7 +318,7 @@ enum DuaLibrary {
             translation: "My Lord, truly I am in need of whatever good You send down to me.",
             banglaTranslation: "হে আমার রব, তুমি আমার প্রতি যে কল্যাণই নাজিল করো, আমি তার মুখাপেক্ষী।",
             reference: .quran(surah: "Al-Qasas", banglaSurah: "আল-কাসাস", chapter: 28, verses: "24"),
-            categories: [.worldlyHappiness, .wellbeing, .quranic],
+            categories: [.worldlyHappiness, .wellbeing, .quranic, .fearDistress],
             reflection: "A beautiful dua for provision, openings, and honest dependence on Allah."
         ),
         Dua(
@@ -329,7 +329,7 @@ enum DuaLibrary {
             translation: "My Lord, have mercy upon them as they raised me when I was small.",
             banglaTranslation: "হে আমার রব, আমার পিতা-মাতার প্রতি দয়া করো, যেমন তাঁরা আমাকে ছোটবেলায় লালন-পালন করেছেন।",
             reference: .quran(surah: "Al-Isra", banglaSurah: "আল-ইসরা", chapter: 17, verses: "24"),
-            categories: [.heartPurity, .akhirah, .quranic],
+            categories: [.heartPurity, .akhirah, .quranic, .goodCharacter],
             reflection: "This dua nurtures gratitude, mercy, and dutifulness toward parents."
         ),
         Dua(
@@ -342,6 +342,355 @@ enum DuaLibrary {
             reference: .quran(surah: "Al-A'raf", banglaSurah: "আল-আরাফ", chapter: 7, verses: "89"),
             categories: [.sorrowAnxiety, .quranic],
             reflection: "Helpful when facing injustice, conflict, or a need for Allah's fair judgment."
+        ),
+        Dua(
+            id: "morning-by-your-leave",
+            title: "Morning: By Your Leave We Live",
+            arabic: "اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
+            transliteration: "Allahumma bika asbahna wa bika amsayna wa bika nahya wa bika namutu wa ilaykan-nushur.",
+            translation: "O Allah, through You we reach morning and evening; through You we live and die, and to You we will be raised.",
+            banglaTranslation: "হে আল্লাহ, তোমারই অনুগ্রহে আমরা সকালে ও সন্ধ্যায় উপনীত হই; তোমারই ইচ্ছায় আমরা বাঁচি ও মরি, আর তোমার কাছেই আমাদের পুনরুত্থান হবে।",
+            reference: .hadith(collection: "Sunan Abi Dawud", book: "General Behavior (Kitab al-Adab), Book 43", number: "5068", path: "abudawud:5068"),
+            categories: [.morning, .heartPurity],
+            reflection: "The morning wording reported in this narration, beginning the day with reliance on Allah and remembrance of resurrection."
+        ),
+        Dua(
+            id: "evening-sovereignty-and-protection",
+            title: "Evening: Goodness and Protection",
+            arabic: "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ اللَّهُمَّ أَسْأَلُكَ خَيْرَ هَذِهِ اللَّيْلَةِ وَأَعُوذُ بِكَ مِنْ شَرِّ هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+            transliteration: "Amsayna wa amsal-mulku lillahi walhamdu lillah. La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli shay'in qadir. Allahumma as'aluka khayra hadhihil-laylah, wa a'udhu bika min sharri hadhihil-laylati wa sharri ma ba'daha. Allahumma inni a'udhu bika minal-kasali wa su'il-kibar. Allahumma inni a'udhu bika min 'adhabin fin-nari wa 'adhabin fil-qabr.",
+            translation: "We have reached evening, and all dominion belongs to Allah. Praise belongs to Allah. He alone is worthy of worship, without partner; His are dominion and praise, and He has power over everything. O Allah, I ask You for the good of this night and seek refuge in You from its evil and the evil after it. I seek refuge in You from laziness, the hardship of old age, punishment in the Fire, and punishment in the grave.",
+            banglaTranslation: "আমরা সন্ধ্যায় উপনীত হয়েছি; সকল রাজত্ব আল্লাহর, আর সব প্রশংসাও তাঁর। তিনি ছাড়া কোনো উপাস্য নেই, তিনি এক, তাঁর কোনো শরিক নেই। রাজত্ব ও প্রশংসা তাঁরই, তিনি সবকিছুর ওপর ক্ষমতাবান। হে আল্লাহ, আমি তোমার কাছে এই রাতের কল্যাণ চাই এবং এই রাত ও এর পরবর্তী সময়ের অনিষ্ট থেকে তোমার আশ্রয় চাই। আমি অলসতা, বার্ধক্যের দুর্দশা, জাহান্নামের শাস্তি ও কবরের শাস্তি থেকে তোমার আশ্রয় চাই।",
+            reference: .hadith(collection: "Sahih Muslim", book: "Remembrance, Supplication, Repentance and Seeking Forgiveness, Book 48", number: "2723a", path: "muslim:2723a"),
+            categories: [.evening, .wellbeing, .akhirah],
+            reflection: "An evening supplication joining praise, reliance on Allah, and refuge from the harms of the night and the Hereafter."
+        ),
+        Dua(
+            id: "morning-evening-protection",
+            title: "Protection in the Morning and Evening",
+            arabic: "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+            transliteration: "Bismillahil-ladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa huwas-Sami'ul-'Alim.",
+            translation: "In Allah's name, with whose name nothing in the earth or the heavens can cause harm. He hears all and knows all.",
+            banglaTranslation: "আল্লাহর নামে, যাঁর নামের সঙ্গে পৃথিবী ও আকাশের কোনো কিছুই ক্ষতি করতে পারে না। তিনি সর্বশ্রোতা, সর্বজ্ঞ।",
+            reference: .hadith(collection: "Sunan Abi Dawud", book: "General Behavior (Kitab al-Adab), Book 43", number: "5088", path: "abudawud:5088"),
+            categories: [.morning, .evening, .wellbeing],
+            reflection: "The narration describes saying this three times in the morning and evening."
+        ),
+        Dua(
+            id: "sayyid-al-istighfar",
+            title: "Sayyid al-Istighfar",
+            arabic: "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+            transliteration: "Allahumma anta Rabbi la ilaha illa anta, khalaqtani wa ana 'abduka, wa ana 'ala 'ahdika wa wa'dika mastata'tu. A'udhu bika min sharri ma sana'tu. Abu'u laka bini'matika 'alayya, wa abu'u laka bidhanbi, faghfir li fa innahu la yaghfirudh-dhunuba illa anta.",
+            translation: "O Allah, You are my Lord; none is worthy of worship except You. You created me and I am Your servant. I keep Your covenant and promise as best I can. I seek refuge in You from the evil I have done. I acknowledge Your favor to me and confess my sin, so forgive me; no one forgives sins except You.",
+            banglaTranslation: "হে আল্লাহ, তুমিই আমার রব; তুমি ছাড়া কোনো উপাস্য নেই। তুমি আমাকে সৃষ্টি করেছ, আমি তোমার বান্দা। আমি যথাসাধ্য তোমার অঙ্গীকার ও প্রতিশ্রুতির ওপর আছি। আমার কৃতকর্মের অনিষ্ট থেকে তোমার আশ্রয় চাই। আমার প্রতি তোমার নিয়ামত স্বীকার করছি এবং আমার গুনাহও স্বীকার করছি। তাই আমাকে ক্ষমা করো; তুমি ছাড়া কেউ গুনাহ ক্ষমা করতে পারে না।",
+            reference: .hadith(collection: "Sahih al-Bukhari", book: "Invocations (Kitab ad-Da'awat), Book 80", number: "6306", path: "bukhari:6306"),
+            categories: [.morning, .evening, .heartPurity, .akhirah],
+            reflection: "A comprehensive plea for forgiveness. The narration speaks of reciting it with conviction during the day and at night."
+        ),
+        Dua(
+            id: "beneficial-knowledge-and-provision",
+            title: "Beneficial Knowledge and Accepted Deeds",
+            arabic: "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
+            transliteration: "Allahumma inni as'aluka 'ilman nafi'an wa rizqan tayyiban wa 'amalan mutaqabbalan.",
+            translation: "O Allah, grant me knowledge that benefits, wholesome provision, and deeds that You accept.",
+            banglaTranslation: "হে আল্লাহ, আমি তোমার কাছে উপকারী জ্ঞান, পবিত্র রিজিক এবং কবুল হওয়া আমল চাই।",
+            reference: .hadith(collection: "Sunan Ibn Majah", book: "Establishing the Prayer and the Sunnah Regarding Them, Book 5", number: "925", path: "ibnmajah:925"),
+            categories: [.morning, .worldlyHappiness, .heartPurity],
+            reflection: "Reported from the Prophet after the salutation of the morning prayer."
+        ),
+        Dua(
+            id: "before-sleep-in-your-name",
+            title: "Before Sleep: In Your Name",
+            arabic: "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+            transliteration: "Bismika Allahumma amutu wa ahya.",
+            translation: "In Your name, O Allah, I die and live.",
+            banglaTranslation: "হে আল্লাহ, তোমার নামেই আমি মরি ও বাঁচি।",
+            reference: .hadith(collection: "Sahih al-Bukhari", book: "Invocations (Kitab ad-Da'awat), Book 80", number: "6324", path: "bukhari:6324"),
+            categories: [.beforeSleep, .heartPurity],
+            reflection: "A short supplication reported before sleep, placing life and death in Allah's care."
+        ),
+        Dua(
+            id: "before-sleep-entrust-my-soul",
+            title: "Before Sleep: Entrusting My Soul",
+            arabic: "بِاسْمِكَ رَبِّ وَضَعْتُ جَنْبِي وَبِكَ أَرْفَعُهُ إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+            transliteration: "Bismika Rabbi wada'tu janbi wa bika arfa'uhu. In amsakta nafsi farhamha, wa in arsaltaha fahfazha bima tahfazu bihi 'ibadakas-salihin.",
+            translation: "In Your name, my Lord, I lay down, and through You I rise. If You take my soul, have mercy on it; if You return it, protect it as You protect Your righteous servants.",
+            banglaTranslation: "হে আমার রব, তোমার নামেই আমি শুয়ে পড়লাম এবং তোমারই সাহায্যে উঠব। তুমি যদি আমার প্রাণ ধরে রাখো, তবে তার প্রতি দয়া করো। আর যদি তা ফিরিয়ে দাও, তবে যেভাবে তোমার সৎ বান্দাদের রক্ষা করো, সেভাবে তাকে রক্ষা করো।",
+            reference: .hadith(collection: "Sahih al-Bukhari", book: "Invocations (Kitab ad-Da'awat), Book 80", number: "6320", path: "bukhari:6320"),
+            categories: [.beforeSleep, .wellbeing],
+            reflection: "The report places this prayer after shaking out the bedding when going to bed."
+        ),
+        Dua(
+            id: "before-sleep-protect-from-punishment",
+            title: "Before Sleep: Protection at Resurrection",
+            arabic: "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+            transliteration: "Allahumma qini 'adhabaka yawma tab'athu 'ibadak.",
+            translation: "O Allah, protect me from Your punishment on the day You raise Your servants.",
+            banglaTranslation: "হে আল্লাহ, যেদিন তুমি তোমার বান্দাদের পুনরুত্থিত করবে, সেদিন তোমার শাস্তি থেকে আমাকে রক্ষা করো।",
+            reference: .hadith(collection: "Sunan Abi Dawud", book: "General Behavior (Kitab al-Adab), Book 43", number: "5045", path: "abudawud:5045"),
+            categories: [.beforeSleep, .akhirah],
+            reflection: "A bedtime prayer that keeps resurrection and accountability in mind."
+        ),
+        Dua(
+            id: "after-waking-praise",
+            title: "After Waking: Praise for Renewed Life",
+            arabic: "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+            transliteration: "Alhamdu lillahil-ladhi ahyana ba'da ma amatana wa ilayhin-nushur.",
+            translation: "Praise belongs to Allah, who gave us life after causing us to die, and to whom we will be raised.",
+            banglaTranslation: "সমস্ত প্রশংসা আল্লাহর, যিনি আমাদের মৃত্যুর পর আবার জীবন দিয়েছেন; আর তাঁর কাছেই আমাদের পুনরুত্থান হবে।",
+            reference: .hadith(collection: "Sahih al-Bukhari", book: "Invocations (Kitab ad-Da'awat), Book 80", number: "6324", path: "bukhari:6324"),
+            categories: [.afterSleep, .heartPurity],
+            reflection: "The waking supplication in this report uses sleep and renewed life as a reminder of resurrection."
+        ),
+        Dua(
+            id: "after-waking-health-and-remembrance",
+            title: "After Waking: Health and Remembrance",
+            arabic: "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي وَرَدَّ عَلَيَّ رُوحِي وَأَذِنَ لِي بِذِكْرِهِ",
+            transliteration: "Alhamdu lillahil-ladhi 'afani fi jasadi wa radda 'alayya ruhi wa adhina li bidhikrih.",
+            translation: "Praise belongs to Allah, who gave my body well-being, returned my soul to me, and allowed me to remember Him.",
+            banglaTranslation: "সমস্ত প্রশংসা আল্লাহর, যিনি আমার দেহে সুস্থতা দিয়েছেন, আমার প্রাণ আমার কাছে ফিরিয়ে দিয়েছেন এবং তাঁকে স্মরণ করার অনুমতি দিয়েছেন।",
+            reference: .hadith(collection: "Jami' at-Tirmidhi", book: "Supplication (Ad-Da'awat), Book 48", number: "3401", path: "tirmidhi:3401"),
+            categories: [.afterSleep, .heartPurity, .wellbeing],
+            reflection: "The waking wording from this report, giving thanks for well-being and the ability to remember Allah."
+        ),
+        Dua(
+            id: "guide-to-best-character",
+            title: "Guide Me to the Best Character",
+            arabic: "وَاهْدِنِي لِأَحْسَنِ الْأَخْلَاقِ لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ وَاصْرِفْ عَنِّي سَيِّئَهَا لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ",
+            transliteration: "Wahdini li-ahsanil-akhlaqi la yahdi li-ahsaniha illa anta, wasrif 'anni sayyi'aha la yasrifu 'anni sayyi'aha illa anta.",
+            translation: "And guide me to the finest character; only You can guide me to it. Turn bad character away from me; only You can turn it away.",
+            banglaTranslation: "আর আমাকে সর্বোত্তম চরিত্রের পথে পরিচালিত করো; তুমি ছাড়া কেউ সে পথে পরিচালিত করতে পারে না। আমার কাছ থেকে মন্দ চরিত্র দূর করো; তুমি ছাড়া কেউ তা দূর করতে পারে না।",
+            reference: .hadith(collection: "Sahih Muslim", book: "Prayer - Travellers, Book 6", number: "771a", path: "muslim:771a"),
+            categories: [.goodCharacter, .heartPurity],
+            reflection: "An excerpt from the longer opening supplication reported in the Prophet's prayer, asking for both good conduct and freedom from its opposite."
+        ),
+        Dua(
+            id: "refuge-from-bad-character",
+            title: "Refuge from Bad Character and Desires",
+            arabic: "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الْأَخْلَاقِ وَالْأَعْمَالِ وَالْأَهْوَاءِ",
+            transliteration: "Allahumma inni a'udhu bika min munkaratil-akhlaqi wal-a'mali wal-ahwa'.",
+            translation: "O Allah, I seek Your protection from objectionable character, actions, and desires.",
+            banglaTranslation: "হে আল্লাহ, আমি মন্দ চরিত্র, মন্দ কাজ এবং মন্দ প্রবৃত্তি থেকে তোমার আশ্রয় চাই।",
+            reference: .hadith(collection: "Jami' at-Tirmidhi", book: "Supplication (Ad-Da'awat), Book 48", number: "3591", path: "tirmidhi:3591"),
+            categories: [.goodCharacter, .heartPurity],
+            reflection: "A prayer for reform of outward behavior, actions, and inward desires."
+        ),
+        Dua(
+            id: "guidance-piety-contentment",
+            title: "Guidance, Piety, Chastity, and Contentment",
+            arabic: "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+            transliteration: "Allahumma inni as'alukal-huda wat-tuqa wal-'afafa wal-ghina.",
+            translation: "O Allah, I ask You for guidance, mindfulness of You, chastity, and freedom from need.",
+            banglaTranslation: "হে আল্লাহ, আমি তোমার কাছে হিদায়াত, তাকওয়া, পবিত্রতা এবং অভাবমুক্তি চাই।",
+            reference: .hadith(collection: "Sahih Muslim", book: "Remembrance, Supplication, Repentance and Seeking Forgiveness, Book 48", number: "2721a", path: "muslim:2721a"),
+            categories: [.goodCharacter, .heartPurity, .worldlyHappiness],
+            reflection: "A concise prayer for an upright life and a heart free from dependence on people."
+        ),
+        Dua(
+            id: "replace-what-the-giver-spends",
+            title: "Recompense for the One Who Gives",
+            arabic: "اللَّهُمَّ أَعْطِ مُنْفِقًا خَلَفًا",
+            transliteration: "Allahumma a'ti munfiqan khalafa.",
+            translation: "O Allah, give replacement to the one who spends.",
+            banglaTranslation: "হে আল্লাহ, যে ব্যক্তি দান করে, তাকে তার বিনিময় দাও।",
+            reference: .hadith(collection: "Sahih al-Bukhari", book: "Obligatory Charity Tax (Zakat), Book 24", number: "1442", path: "bukhari:1442"),
+            categories: [.sadaqah, .worldlyHappiness],
+            reflection: "The positive prayer of one of the angels in this narration, asking Allah to recompense the giver. It is not a required formula before or after donating."
+        ),
+        Dua(
+            id: "bless-the-family-of-abu-awfa",
+            title: "Historical Report: Prayer for Abu Awfa's Family",
+            arabic: "اللَّهُمَّ صَلِّ عَلَى آلِ أَبِي أَوْفَى",
+            transliteration: "Allahumma salli 'ala ali Abi Awfa.",
+            translation: "O Allah, bestow Your blessings on the family of Abu Awfa.",
+            banglaTranslation: "হে আল্লাহ, আবু আওফার পরিবারের ওপর তোমার রহমত ও বরকত বর্ষণ করো।",
+            reference: .hadith(collection: "Sahih al-Bukhari", book: "Obligatory Charity Tax (Zakat), Book 24", number: "1497", path: "bukhari:1497"),
+            categories: [.sadaqah, .goodCharacter],
+            reflection: "The Prophet prayed for Abu Awfa's family when they brought their alms. This is a historically named prayer, not a general personal supplication for every reader.",
+            usage: .historicalExample,
+            contextNote: "This narration records the Prophet's prayer for Abu Awfa's family when they brought charity. The named wording is a historical example, not a general personal invocation or a required formula for giving."
+        ),
+        Dua(
+            id: "blessing-for-those-who-feed-us",
+            title: "Bless Those Who Provide Food",
+            arabic: "اللَّهُمَّ بَارِكْ لَهُمْ فِي مَا رَزَقْتَهُمْ وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+            transliteration: "Allahumma barik lahum fi ma razaqtahum waghfir lahum warhamhum.",
+            translation: "O Allah, bless the provision You gave them, forgive them, and show them mercy.",
+            banglaTranslation: "হে আল্লাহ, তুমি তাদের যে রিজিক দিয়েছ তাতে বরকত দাও, তাদের ক্ষমা করো এবং তাদের প্রতি দয়া করো।",
+            reference: .hadith(collection: "Sahih Muslim", book: "Drinks (Al-Ashribah), Book 36", number: "2042a", path: "muslim:2042a"),
+            categories: [.sadaqah, .goodCharacter, .worldlyHappiness],
+            reflection: "Reported as a guest's prayer for the household that hosted and fed him. Included with generosity and hospitality, not as a special zakat formula."
+        ),
+        Dua(
+            id: "remove-resentment-from-hearts",
+            title: "Remove Resentment from Our Hearts",
+            arabic: "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَحِيمٌ",
+            transliteration: "Rabbanaghfir lana wa li-ikhwaninal-ladhina sabaquna bil-iman, wa la taj'al fi qulubina ghillan lilladhina amanu. Rabbana innaka Ra'ufur-Rahim.",
+            translation: "Our Lord, forgive us and our fellow believers who came before us in faith. Leave no resentment in our hearts toward those who believe. Our Lord, You are full of kindness and mercy.",
+            banglaTranslation: "হে আমাদের রব, আমাদের এবং ঈমানে আমাদের আগে অগ্রসর হওয়া ভাইদের ক্ষমা করো। মুমিনদের প্রতি আমাদের অন্তরে কোনো বিদ্বেষ রেখো না। হে আমাদের রব, নিশ্চয়ই তুমি পরম স্নেহশীল, পরম দয়ালু।",
+            reference: .quran(surah: "Al-Hashr", banglaSurah: "আল-হাশর", chapter: 59, verses: "10"),
+            categories: [.goodCharacter, .heartPurity, .quranic],
+            reflection: "The supplication within this ayah joins forgiveness for others with a plea for a heart free from resentment."
+        ),
+        Dua(
+            id: "make-us-submissive",
+            title: "Make Us Submissive to You",
+            arabic: "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَا أُمَّةً مُسْلِمَةً لَكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ",
+            transliteration: "Rabbana waj'alna muslimayni laka wa min dhurriyyatina ummatan muslimatan laka, wa arina manasikana wa tub 'alayna, innaka antat-Tawwabur-Rahim.",
+            translation: "Our Lord, make the two of us submissive to You, and from our descendants a people submissive to You. Teach us our rites and accept our repentance. You are the One who accepts repentance, the Merciful.",
+            banglaTranslation: "হে আমাদের রব, আমাদের দুজনকে তোমার অনুগত করো এবং আমাদের বংশধরদের মধ্য থেকে তোমার অনুগত একটি জাতি সৃষ্টি করো। আমাদের ইবাদতের নিয়ম দেখিয়ে দাও এবং আমাদের তাওবা কবুল করো। নিশ্চয়ই তুমিই তাওবা কবুলকারী, পরম দয়ালু।",
+            reference: .quran(surah: "Al-Baqarah", banglaSurah: "আল-বাকারা", chapter: 2, verses: "128"),
+            categories: [.goodCharacter, .heartPurity, .quranic],
+            reflection: "The prayer of Ibrahim and Isma'il for submission, righteous descendants, and accepted repentance."
+        ),
+        Dua(
+            id: "steadfast-in-prayer",
+            title: "Keep Me and My Descendants in Prayer",
+            arabic: "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+            transliteration: "Rabbij'alni muqimas-salati wa min dhurriyyati, Rabbana wa taqabbal du'a'.",
+            translation: "My Lord, make me steadfast in prayer, and my descendants too. Our Lord, accept my supplication.",
+            banglaTranslation: "হে আমার রব, আমাকে নামাজ প্রতিষ্ঠাকারী করো এবং আমার বংশধরদেরও। হে আমাদের রব, আমার দোয়া কবুল করো।",
+            reference: .quran(surah: "Ibrahim", banglaSurah: "ইবরাহিম", chapter: 14, verses: "40"),
+            categories: [.heartPurity, .akhirah, .quranic],
+            reflection: "Ibrahim's prayer for a life of worship that continues through his descendants."
+        ),
+        Dua(
+            id: "forgive-our-excesses",
+            title: "Forgive Our Excesses and Make Us Steadfast",
+            arabic: "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+            transliteration: "Rabbanaghfir lana dhunubana wa israfana fi amrina wa thabbit aqdamana wansurna 'alal-qawmil-kafirin.",
+            translation: "Our Lord, forgive our sins and our excesses in what we do. Make our feet firm, and help us against the disbelieving people.",
+            banglaTranslation: "হে আমাদের রব, আমাদের পাপ ও কাজে সীমালঙ্ঘন ক্ষমা করো, আমাদের পা অবিচল রাখো এবং অবিশ্বাসী সম্প্রদায়ের বিরুদ্ধে আমাদের সাহায্য করো।",
+            reference: .quran(surah: "Ali 'Imran", banglaSurah: "আলে ইমরান", chapter: 3, verses: "147"),
+            categories: [.heartPurity, .sorrowAnxiety, .quranic],
+            reflection: "A prayer in the Quran's account of believers standing with their prophets, joining repentance with steadfastness."
+        ),
+        Dua(
+            id: "surah-al-falaq",
+            title: "Surah Al-Falaq: Refuge in the Lord of Daybreak",
+            arabic: "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ\nمِنْ شَرِّ مَا خَلَقَ\nوَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ\nوَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ\nوَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+            transliteration: "Qul a'udhu bi-Rabbil-falaq. Min sharri ma khalaq. Wa min sharri ghasiqin idha waqab. Wa min sharrin-naffathati fil-'uqad. Wa min sharri hasidin idha hasad.",
+            translation: "Say: I seek refuge in the Lord of daybreak, from the evil of what He created, from the evil of darkness when it settles, from the evil of those who blow on knots, and from the evil of an envier when he envies.",
+            banglaTranslation: "বলো, আমি আশ্রয় চাই প্রভাতের রবের কাছে, তাঁর সৃষ্টির অনিষ্ট থেকে, অন্ধকারের অনিষ্ট থেকে যখন তা ঘনিয়ে আসে, গিঁটে ফুঁদানকারিণীদের অনিষ্ট থেকে এবং হিংসুকের অনিষ্ট থেকে যখন সে হিংসা করে।",
+            reference: .quran(surah: "Al-Falaq", banglaSurah: "আল-ফালাক", chapter: 113, verses: "1-5"),
+            categories: [.morning, .evening, .beforeSleep, .wellbeing, .quranic],
+            reflection: "The complete surah, recited with Al-Ikhlas and An-Nas in the reported morning/evening and bedtime practices.",
+            usage: .quranRecitation,
+            practiceReferences: [
+                .hadith(collection: "Sunan Abi Dawud", book: "General Behavior (Kitab al-Adab), Book 43", number: "5082", path: "abudawud:5082"),
+                .hadith(collection: "Sahih al-Bukhari", book: "Virtues of the Quran, Book 66", number: "5017", path: "bukhari:5017")
+            ]
+        ),
+        Dua(
+            id: "surah-an-nas",
+            title: "Surah An-Nas: Refuge from Whispering",
+            arabic: "قُلْ أَعُوذُ بِرَبِّ النَّاسِ\nمَلِكِ النَّاسِ\nإِلَهِ النَّاسِ\nمِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ\nالَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ\nمِنَ الْجِنَّةِ وَالنَّاسِ",
+            transliteration: "Qul a'udhu bi-Rabbin-nas. Malikin-nas. Ilahin-nas. Min sharril-waswasil-khannas. Alladhi yuwaswisu fi sudurin-nas. Minal-jinnati wan-nas.",
+            translation: "Say: I seek refuge in the Lord of humankind, the King of humankind, the God of humankind, from the evil of the retreating whisperer who whispers into people's hearts, from among jinn and humankind.",
+            banglaTranslation: "বলো, আমি আশ্রয় চাই মানুষের রব, মানুষের অধিপতি, মানুষের উপাস্যের কাছে, আত্মগোপনকারী কুমন্ত্রণাদাতার অনিষ্ট থেকে, যে মানুষের অন্তরে কুমন্ত্রণা দেয়, জিন ও মানুষের মধ্য থেকে।",
+            reference: .quran(surah: "An-Nas", banglaSurah: "আন-নাস", chapter: 114, verses: "1-6"),
+            categories: [.morning, .evening, .beforeSleep, .heartPurity, .quranic],
+            reflection: "The complete surah, recited with Al-Ikhlas and Al-Falaq in the reported morning/evening and bedtime practices.",
+            usage: .quranRecitation,
+            practiceReferences: [
+                .hadith(collection: "Sunan Abi Dawud", book: "General Behavior (Kitab al-Adab), Book 43", number: "5082", path: "abudawud:5082"),
+                .hadith(collection: "Sahih al-Bukhari", book: "Virtues of the Quran, Book 66", number: "5017", path: "bukhari:5017")
+            ]
+        ),
+        Dua(
+            id: "surah-al-ikhlas",
+            title: "Surah Al-Ikhlas: The Oneness of Allah",
+            arabic: "قُلْ هُوَ اللَّهُ أَحَدٌ\nاللَّهُ الصَّمَدُ\nلَمْ يَلِدْ وَلَمْ يُولَدْ\nوَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+            transliteration: "Qul huwallahu ahad. Allahus-samad. Lam yalid wa lam yulad. Wa lam yakun lahu kufuwan ahad.",
+            translation: "Say: He is Allah, One. Allah, the Self-Sufficient on whom all depend. He neither begets nor was born, and no one is equal to Him.",
+            banglaTranslation: "বলো, তিনি আল্লাহ, এক ও অদ্বিতীয়। আল্লাহ অমুখাপেক্ষী, সকলেই তাঁর মুখাপেক্ষী। তিনি কাউকে জন্ম দেননি এবং তাঁকেও জন্ম দেওয়া হয়নি। আর তাঁর সমতুল্য কেউ নেই।",
+            reference: .quran(surah: "Al-Ikhlas", banglaSurah: "আল-ইখলাস", chapter: 112, verses: "1-4"),
+            categories: [.morning, .evening, .beforeSleep, .heartPurity, .quranic],
+            reflection: "The complete four-verse surah affirms Allah's oneness. The cited reports include Al-Ikhlas together with Al-Falaq and An-Nas; this is Quran recitation rather than a direct request.",
+            usage: .quranRecitation,
+            practiceReferences: [
+                .hadith(collection: "Sunan Abi Dawud", book: "General Behavior (Kitab al-Adab), Book 43", number: "5082", path: "abudawud:5082"),
+                .hadith(collection: "Sahih al-Bukhari", book: "Virtues of the Quran, Book 66", number: "5017", path: "bukhari:5017")
+            ]
+        ),
+        Dua(
+            id: "praise-by-the-number-of-creation",
+            title: "Subhanallahi wa Bihamdihi: Praise Beyond Measure",
+            arabic: "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
+            transliteration: "Subhanallahi wa bihamdihi 'adada khalqihi wa rida nafsihi wa zinata 'arshihi wa midada kalimatih.",
+            translation: "Glory and praise belong to Allah, as many as His creation, as befits His pleasure, as weighty as His Throne, and as abundant as the ink for His words.",
+            banglaTranslation: "আল্লাহর পবিত্রতা ও প্রশংসা ঘোষণা করছি তাঁর সৃষ্টির সংখ্যার সমান, তাঁর সন্তুষ্টির পরিমাণ, তাঁর আরশের ওজনের সমান এবং তাঁর বাণীসমূহ লিখতে প্রয়োজনীয় কালির পরিমাণ।",
+            reference: .hadith(collection: "Sahih Muslim", book: "Remembrance, Supplication, Repentance and Seeking Forgiveness, Book 48", number: "2726a", path: "muslim:2726a"),
+            categories: [.morning, .evening, .heartPurity],
+            reflection: "A remembrance of Allah's limitless greatness and praise, taught to Juwayriyah in the morning.",
+            usage: .remembrance,
+            contextNote: "Muslim 2726a records this complete phrase being said three times in the morning. Its evening placement is for general remembrance; this report does not establish a separate evening-specific practice or count."
+        ),
+        Dua(
+            id: "ayatul-kursi",
+            title: "Ayatul Kursi: The Verse of the Kursi",
+            arabic: "اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+            transliteration: "Allahu la ilaha illa Huwal-Hayyul-Qayyum. La ta'khudhuhu sinatun wa la nawm. Lahu ma fis-samawati wa ma fil-ard. Man dhal-ladhi yashfa'u 'indahu illa bi-idhnih. Ya'lamu ma bayna aydihim wa ma khalfahum. Wa la yuhituna bi-shay'in min 'ilmihi illa bima sha'. Wasi'a kursiyyuhus-samawati wal-ard. Wa la ya'uduhu hifzuhuma wa Huwal-'Aliyyul-'Azim.",
+            translation: "Allah: none is worthy of worship except Him, the Ever-Living, the Sustainer of all. Neither drowsiness nor sleep overtakes Him. Everything in the heavens and on earth belongs to Him. Who can intercede with Him unless He permits it? He knows what lies before them and behind them. They comprehend nothing of His knowledge except what He wills. His Kursi extends over the heavens and the earth, and preserving them does not weary Him. He is the Most High, the Magnificent.",
+            banglaTranslation: "আল্লাহ, তিনি ছাড়া কোনো উপাস্য নেই। তিনি চিরঞ্জীব, সবকিছুর ধারক ও রক্ষক। তাঁকে তন্দ্রা বা নিদ্রা স্পর্শ করে না। আসমানসমূহে ও পৃথিবীতে যা কিছু আছে সব তাঁরই। কে আছে যে তাঁর অনুমতি ছাড়া তাঁর কাছে সুপারিশ করতে পারে? তাদের সামনে ও পেছনে যা কিছু আছে তিনি জানেন। তিনি যা ইচ্ছা করেন তা ছাড়া তাঁর জ্ঞানের কিছুই তারা আয়ত্ত করতে পারে না। তাঁর কুরসি আসমানসমূহ ও পৃথিবীকে পরিব্যাপ্ত করে আছে, আর এগুলোর রক্ষণাবেক্ষণ তাঁকে ক্লান্ত করে না। তিনি সুউচ্চ, সুমহান।",
+            reference: .quran(surah: "Al-Baqarah", banglaSurah: "আল-বাকারা", chapter: 2, verses: "255"),
+            categories: [.beforeSleep, .wellbeing, .quranic],
+            reflection: "The complete verse affirms Allah's life, knowledge, authority, and care over all creation.",
+            usage: .quranRecitation,
+            practiceReferences: [
+                .hadith(collection: "Sahih al-Bukhari", book: "Representation, Authorization, Business by Proxy, Book 40", number: "2311", path: "bukhari:2311")
+            ],
+            contextNote: "Bukhari 2311 records reciting the entire Ayatul Kursi when going to bed."
+        ),
+        Dua(
+            id: "al-baqarah-last-three-verses",
+            title: "Al-Baqarah: The Last Three Verses",
+            arabic: "لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ وَإِنْ تُبْدُوا مَا فِي أَنْفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُمْ بِهِ اللَّهُ ۖ فَيَغْفِرُ لِمَنْ يَشَاءُ وَيُعَذِّبُ مَنْ يَشَاءُ ۗ وَاللَّهُ عَلَى كُلِّ شَيْءٍ قَدِيرٌ ﴿٢٨٤﴾\n\nآمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ ﴿٢٨٥﴾\n\nلَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ ﴿٢٨٦﴾",
+            transliteration: "(2:284) Lillahi ma fis-samawati wa ma fil-ard. Wa in tubdu ma fi anfusikum aw tukhfuhu yuhasibkum bihillah. Fa-yaghfiru liman yasha'u wa yu'adhdhibu man yasha'. Wallahu 'ala kulli shay'in qadir.\n\n(2:285) Amanar-rasulu bima unzila ilayhi mir-rabbihi wal-mu'minun. Kullun amana billahi wa mala'ikatihi wa kutubihi wa rusulih. La nufarriqu bayna ahadin mir-rusulih. Wa qalu sami'na wa ata'na, ghufranaka Rabbana wa ilaykal-masir.\n\n(2:286) La yukallifullahu nafsan illa wus'aha. Laha ma kasabat wa 'alayha maktasabat. Rabbana la tu'akhidhna in nasina aw akhta'na. Rabbana wa la tahmil 'alayna isran kama hamaltahu 'alal-ladhina min qablina. Rabbana wa la tuhammilna ma la taqata lana bih. Wa'fu 'anna waghfir lana warhamna. Anta mawlana fansurna 'alal-qawmil-kafirin.",
+            translation: "(2:284) Everything in the heavens and on earth belongs to Allah. Whether you disclose what is within you or hide it, Allah will hold you to account for it. He forgives whom He wills and punishes whom He wills. Allah has power over all things.\n\n(2:285) The Messenger believes in what has been sent down to him from his Lord, as do the believers. All believe in Allah, His angels, His Books, and His messengers: 'We make no distinction between any of His messengers.' They say, 'We hear and obey. Your forgiveness, our Lord; to You is the final return.'\n\n(2:286) Allah does not charge a soul beyond its capacity. It receives what good it has earned and bears what evil it has earned. Our Lord, do not hold us to account if we forget or make a mistake. Our Lord, do not lay upon us a burden like the one You laid on those before us. Our Lord, do not burden us with what we have no strength to bear. Pardon us, forgive us, and have mercy on us. You are our Protector; grant us victory over the disbelieving people.",
+            banglaTranslation: "(২:২৮৪) আসমানসমূহ ও পৃথিবীতে যা কিছু আছে সব আল্লাহরই। তোমাদের অন্তরে যা আছে তা প্রকাশ করো বা গোপন রাখো, আল্লাহ তার হিসাব নেবেন। তিনি যাকে ইচ্ছা ক্ষমা করেন এবং যাকে ইচ্ছা শাস্তি দেন। আল্লাহ সবকিছুর ওপর ক্ষমতাবান।\n\n(২:২৮৫) রাসুল তাঁর রবের পক্ষ থেকে তাঁর প্রতি যা নাজিল হয়েছে তাতে ঈমান এনেছেন, মুমিনরাও। প্রত্যেকেই আল্লাহ, তাঁর ফেরেশতাগণ, তাঁর কিতাবসমূহ ও তাঁর রাসুলগণের প্রতি ঈমান এনেছে। তারা বলে, আমরা তাঁর রাসুলগণের মধ্যে কোনো পার্থক্য করি না। তারা আরও বলে, আমরা শুনলাম ও আনুগত্য করলাম। হে আমাদের রব, আমরা তোমার ক্ষমা চাই, আর তোমার কাছেই ফিরে যেতে হবে।\n\n(২:২৮৬) আল্লাহ কাউকে তার সাধ্যের বাইরে দায়িত্ব দেন না। সে যা সৎকর্ম করে তার ফল তারই, আর যা মন্দকর্ম করে তার দায়ও তারই। হে আমাদের রব, আমরা ভুলে গেলে বা ভুল করলে আমাদের পাকড়াও করো না। হে আমাদের রব, আমাদের ওপর এমন বোঝা চাপিয়ো না যেমন আমাদের পূর্ববর্তীদের ওপর চাপিয়েছিলে। হে আমাদের রব, যে বোঝা বহনের শক্তি আমাদের নেই তা আমাদের ওপর চাপিয়ো না। আমাদের অপরাধ মার্জনা করো, আমাদের ক্ষমা করো এবং আমাদের প্রতি দয়া করো। তুমিই আমাদের অভিভাবক। তাই অবিশ্বাসী সম্প্রদায়ের বিরুদ্ধে আমাদের সাহায্য করো।",
+            reference: .quran(surah: "Al-Baqarah", banglaSurah: "আল-বাকারা", chapter: 2, verses: "284-286"),
+            categories: [.beforeSleep, .akhirah, .quranic],
+            reflection: "The final three verses bring together Allah's sovereignty, faith, accountability, and prayers for forgiveness and mercy.",
+            usage: .quranRecitation,
+            practiceReferences: [
+                .hadith(collection: "Sahih al-Bukhari", book: "Virtues of the Quran, Book 66", number: "5009", path: "bukhari:5009")
+            ],
+            contextNote: "All three final verses (2:284-286) are included for general Quran recitation. The specific night-time report in Bukhari 5009 concerns the last TWO verses (2:285-286), not a prescribed three-verse bedtime formula."
+        ),
+        Dua(
+            id: "protection-from-peoples-harm",
+            title: "Protection When Afraid of People's Harm",
+            arabic: "اللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِهِمْ وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ",
+            transliteration: "Allahumma inna naj'aluka fi nuhurihim wa na'udhu bika min shururihim.",
+            translation: "O Allah, we place You before them as our protection, and seek Your refuge from their harm.",
+            banglaTranslation: "হে আল্লাহ, তাদের মোকাবিলায় আমরা তোমাকেই আমাদের রক্ষাকারী হিসেবে রাখছি এবং তাদের অনিষ্ট থেকে তোমার আশ্রয় চাই।",
+            reference: .hadith(collection: "Sunan Abi Dawud", book: "Prayer: Detailed Injunctions about Witr (Kitab al-Witr), Book 8", number: "1537", path: "abudawud:1537"),
+            categories: [.fearDistress, .sorrowAnxiety, .wellbeing],
+            reflection: "Reported when the Prophet feared harm from a group of people; a prayer for protection, not a reason to assume every person is a threat."
+        ),
+        Dua(
+            id: "remembrance-in-severe-distress",
+            title: "Remembrance in Severe Distress",
+            arabic: "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+            transliteration: "La ilaha illallahul-'Azimul-Halim. La ilaha illallahu Rabbul-'arshil-'azim. La ilaha illallahu Rabbus-samawati wa Rabbul-ardi wa Rabbul-'arshil-karim.",
+            translation: "None is worthy of worship except Allah, the Magnificent, the Forbearing. None is worthy of worship except Allah, Lord of the mighty Throne. None is worthy of worship except Allah, Lord of the heavens, Lord of the earth, and Lord of the noble Throne.",
+            banglaTranslation: "আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি সুমহান, পরম সহনশীল। আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি মহান আরশের রব। আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি আসমানসমূহের রব, পৃথিবীর রব এবং সম্মানিত আরশের রব।",
+            reference: .hadith(collection: "Sahih al-Bukhari", book: "Invocations (Kitab ad-Da'awat), Book 80", number: "6346", path: "bukhari:6346"),
+            categories: [.fearDistress, .sorrowAnxiety, .heartPurity],
+            reflection: "The Arabic narration records these words of praise at a time of severe distress, turning to Allah's greatness and forbearance.",
+            usage: .remembrance
+        ),
+        Dua(
+            id: "preserve-blessings-and-wellbeing",
+            title: "Preserve Blessings and Well-Being",
+            arabic: "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ",
+            transliteration: "Allahumma inni a'udhu bika min zawali ni'matika wa tahawwuli 'afiyatika wa fuja'ati niqmatika wa jami'i sakhatik.",
+            translation: "O Allah, I seek Your protection from losing Your blessings, from the loss of the well-being You grant, from Your sudden punishment, and from everything that displeases You.",
+            banglaTranslation: "হে আল্লাহ, তোমার নিয়ামত চলে যাওয়া, তোমার দেওয়া সুস্থতা ও নিরাপত্তা বদলে যাওয়া, তোমার আকস্মিক শাস্তি এবং তোমার সব ধরনের অসন্তুষ্টি থেকে আমি তোমার আশ্রয় চাই।",
+            reference: .hadith(collection: "Sahih Muslim", book: "Heart-Melting Traditions (Kitab ar-Riqaq), Book 49", number: "2739", path: "muslim:2739"),
+            categories: [.fearDistress, .wellbeing, .akhirah],
+            reflection: "A prayer for continued blessings and well-being, without treating illness or hardship as proof of divine displeasure."
         )
     ]
 }

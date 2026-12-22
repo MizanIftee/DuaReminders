@@ -23,9 +23,16 @@ struct DuaCardView: View {
             .frame(minHeight: reservesBookmarkSpace ? 32 : 0, alignment: .leading)
             .padding(.trailing, reservesBookmarkSpace ? 40 : 0)
 
+            if !dua.isDailyUse {
+                Label("Historical Report", systemImage: "info.circle")
+                    .font(.caption.weight(.medium))
+                    .foregroundStyle(Color.themeMuted)
+            }
+
             Text(dua.arabic)
                 .font(.system(size: 24, weight: .medium, design: .serif))
                 .foregroundStyle(Color.themeInk)
+                .lineLimit(dua.usage == .quranRecitation ? 4 : nil)
                 .multilineTextAlignment(.trailing)
                 .frame(maxWidth: .infinity, alignment: .trailing)
 
@@ -36,6 +43,7 @@ struct DuaCardView: View {
                 Text(dua.banglaTranslation)
                     .foregroundStyle(Color.themeInk)
                     .lineSpacing(4)
+                    .lineLimit(dua.usage == .quranRecitation ? 3 : nil)
                     .fixedSize(horizontal: false, vertical: true)
             }
 
@@ -100,31 +108,39 @@ struct DuaLibraryRow: View {
 
             // Keep the bookmark action outside the navigation link.
             BookmarkButton(dua: dua)
-                .padding(12)
+                .padding(compact ? 6 : 12)
         }
     }
 
     private var quickAccessCard: some View {
         let activity = activityStore.activity(for: dua)
-        return VStack(alignment: .leading, spacing: 10) {
+        return VStack(alignment: .leading, spacing: 6) {
             Text(dua.title)
-                .font(.headline)
+                .font(.subheadline.weight(.semibold))
                 .foregroundStyle(Color.themeInk)
                 .fixedSize(horizontal: false, vertical: true)
-                .frame(maxWidth: .infinity, minHeight: 32, alignment: .leading)
-                .padding(.trailing, 36)
+                .frame(maxWidth: .infinity, minHeight: 24, alignment: .leading)
+                .padding(.trailing, 32)
 
-            Text(dua.source)
-                .font(.caption)
-                .foregroundStyle(Color.themeMuted)
-                .fixedSize(horizontal: false, vertical: true)
+            HStack(alignment: .firstTextBaseline, spacing: 8) {
+                Text(dua.source)
+                    .font(.caption)
+                    .foregroundStyle(Color.themeMuted)
+                    .fixedSize(horizontal: false, vertical: true)
 
-            Label(activity.readCount > 0 ? "\(activity.readCount) read\(activity.readCount == 1 ? "" : "s")" : "Saved", systemImage: activity.readCount > 0 ? "clock" : "bookmark.fill")
-                .font(.caption.weight(.medium))
-                .foregroundStyle(Color.themePrimary)
+                Spacer(minLength: 0)
+                if activity.readCount > 0 {
+                    Label("\(activity.readCount)", systemImage: "clock")
+                        .font(.caption)
+                        .foregroundStyle(Color.themePrimary)
+                        .fixedSize()
+                        .help("\(activity.readCount) read\(activity.readCount == 1 ? "" : "s")")
+                        .accessibilityLabel("\(activity.readCount) read\(activity.readCount == 1 ? "" : "s")")
+                }
+            }
         }
-        .padding(16)
-        .frame(maxWidth: .infinity, minHeight: 140, alignment: .topLeading)
+        .padding(12)
+        .frame(maxWidth: .infinity, minHeight: 76, alignment: .topLeading)
         .background(Color.white)
         .clipShape(RoundedRectangle(cornerRadius: 8))
         .overlay(RoundedRectangle(cornerRadius: 8).stroke(Color.themePrimary.opacity(0.15)))

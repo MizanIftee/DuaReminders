@@ -89,7 +89,7 @@ final class DuaActivityStore {
     func suggestions(in duas: [Dua], limit: Int = 3) -> [Dua] {
         let visited = duas.filter {
             let activity = activity(for: $0)
-            return activity.isBookmarked || activity.readCount > 0
+            return $0.isDailyUse && (activity.isBookmarked || activity.readCount > 0)
         }
         return Array(sorted(visited, by: .recommended).prefix(max(0, limit)))
     }

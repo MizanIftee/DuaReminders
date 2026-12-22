@@ -9,15 +9,21 @@ struct LibraryView: View {
     @State private var sortOrder: DuaSortOrder = .recommended
     @State private var confirmsHistoryReset = false
 
+    init(duas: [Dua], initialCategory: DuaCategory? = nil) {
+        self.duas = duas
+        _selectedCategory = State(initialValue: initialCategory)
+    }
+
     private var isSearching: Bool {
         !searchText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
     }
 
     private var filteredDuas: [Dua] {
-        activityStore.sorted(duas.filter { dua in
+        let collection = selectedCategory.map { DuaCollection.entries(for: $0, in: duas) } ?? duas
+        return activityStore.sorted(collection.filter { dua in
             let matchesSearch = dua.matchesSearch(searchText)
             let matchesCategory = selectedCategory.map { dua.categories.contains($0) } ?? true
-            return matchesSearch && matchesCategory
+            return dua.isDailyUse && matchesSearch && matchesCategory
         }, by: sortOrder)
     }
 
@@ -29,13 +35,15 @@ struct LibraryView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 if !suggestions.isEmpty {
-                    Text("Your Go-To Duas")
-                        .font(.title2.weight(.semibold))
-                        .foregroundStyle(Color.themeInk)
+                    VStack(alignment: .leading, spacing: 10) {
+                        Text("Your Go-To Duas")
+                            .font(.title2.weight(.semibold))
+                            .foregroundStyle(Color.themeInk)
 
-                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 240), alignment: .top)], spacing: 12) {
-                        ForEach(suggestions) { dua in
-                            DuaLibraryRow(dua: dua, compact: true)
+                        LazyVGrid(columns: [GridItem(.adaptive(minimum: 240), alignment: .top)], spacing: 10) {
+                            ForEach(suggestions) { dua in
+                                DuaLibraryRow(dua: dua, compact: true)
+                            }
                         }
                     }
 
@@ -67,7 +75,7 @@ struct LibraryView: View {
             .padding(20)
         }
         .background(Color.themeCanvas.ignoresSafeArea())
-        .navigationTitle("Dua Companion")
+        .navigationTitle(selectedCategory.map { $0.title.hasSuffix("Duas") ? $0.title : "\($0.title) Duas" } ?? "Dua Companion")
         .searchable(text: $searchText, prompt: "Search by title, meaning, or source")
         .toolbar {
             ToolbarItem(placement: .primaryAction) {

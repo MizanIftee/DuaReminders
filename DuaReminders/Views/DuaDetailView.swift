@@ -33,6 +33,43 @@ struct DuaDetailView: View {
 
                 categoryRow
 
+                if let note = dua.contextNote {
+                    Label {
+                        Text(note).fixedSize(horizontal: false, vertical: true)
+                    } icon: {
+                        Image(systemName: "info.circle")
+                    }
+                    .font(.callout)
+                    .foregroundStyle(Color.themePrimary)
+                }
+
+                if dua.usage == .quranRecitation {
+                    Label(dua.usage.title, systemImage: "book")
+                        .font(.subheadline.weight(.medium))
+                        .foregroundStyle(Color.themePrimary)
+                } else if dua.usage == .remembrance {
+                    Label(dua.usage.title, systemImage: "sparkles")
+                        .font(.subheadline.weight(.medium))
+                        .foregroundStyle(Color.themePrimary)
+                }
+
+                if !dua.practiceReferences.isEmpty {
+                    detailCard(title: "Practice References") {
+                        ForEach(dua.practiceReferences, id: \.self) { reference in
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text(reference.citation).font(.subheadline.weight(.medium))
+                                Text(reference.detail).font(.caption)
+                                if let url = reference.url {
+                                    Link(destination: url) {
+                                        Label("Read source", systemImage: "arrow.up.right.square")
+                                    }
+                                    .font(.caption)
+                                }
+                            }
+                        }
+                    }
+                }
+
                 detailCard(title: "Arabic") {
                     Text(dua.arabic)
                         .font(.system(size: 30, weight: .medium, design: .serif))

@@ -10,6 +10,11 @@ struct Dua: Identifiable, Hashable {
     let reference: DuaReference
     let categories: [DuaCategory]
     let reflection: String
+    var usage: DuaUsage = .supplication
+    var practiceReferences: [DuaReference] = []
+    var contextNote: String? = nil
+
+    var isDailyUse: Bool { usage != .historicalExample }
 
     var source: String { reference.citation }
 
@@ -20,8 +25,43 @@ struct Dua: Identifiable, Hashable {
 
     func matchesSearch(_ text: String) -> Bool {
         let query = text.trimmingCharacters(in: .whitespacesAndNewlines)
-        return query.isEmpty || [title, arabic, transliteration, translation, banglaTranslation, source, reference.detail]
-            .contains { $0.localizedCaseInsensitiveContains(query) }
+        let fields = [title, arabic, transliteration, translation, banglaTranslation, source, reference.detail]
+            + categories.flatMap { [$0.title] + $0.searchKeywords }
+            + practiceReferences.flatMap { [$0.citation, $0.detail] }
+        return query.split(whereSeparator: \.isWhitespace).allSatisfy { word in
+            fields.contains { $0.localizedCaseInsensitiveContains(String(word)) }
+        }
+    }
+}
+
+enum DuaUsage: String, Hashable {
+    case supplication
+    case remembrance
+    case quranRecitation
+    case historicalExample
+
+    var title: String {
+        switch self {
+        case .supplication: return "Supplication"
+        case .remembrance: return "Remembrance"
+        case .quranRecitation: return "Quran Recitation"
+        case .historicalExample: return "Historical Report"
+        }
+    }
+}
+
+enum DuaCollection {
+    static func entries(for category: DuaCategory, in duas: [Dua]) -> [Dua] {
+        let entries = duas.filter { $0.isDailyUse && $0.categories.contains(category) }
+        guard [.morning, .evening, .beforeSleep].contains(category) else { return entries }
+        return entries.enumerated().sorted { left, right in
+            let a = left.element, b = right.element
+            if (a.usage == .quranRecitation) != (b.usage == .quranRecitation) { return a.usage == .quranRecitation }
+            if a.usage == .quranRecitation, b.usage == .quranRecitation,
+               case let .quran(_, _, chapterA, _) = a.reference,
+               case let .quran(_, _, chapterB, _) = b.reference, chapterA != chapterB { return chapterA < chapterB }
+            return left.offset < right.offset
+        }.map(\.element)
     }
 }
 

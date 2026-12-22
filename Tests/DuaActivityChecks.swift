@@ -97,6 +97,12 @@ enum DuaActivityChecks {
         precondition(DuaActivityStore(databaseURL: url).activities == store.activities)
         precondition(DuaActivityStore(databaseURL: folder.appendingPathComponent("separate.sqlite3")).activities.isEmpty)
 
+        let historical = duas.first { $0.id == "bless-the-family-of-abu-awfa" }!
+        store.toggleBookmark(historical)
+        store.recordRead(historical)
+        precondition(store.bookmarks(in: duas).contains { $0.id == historical.id }, "Historical bookmarks must not be deleted")
+        precondition(!store.suggestions(in: duas).contains { $0.id == historical.id }, "Historical examples must not be recommended as daily practice")
+
         let blockedParent = folder.appendingPathComponent("not-a-directory")
         try Data("blocked".utf8).write(to: blockedParent)
         let failed = DuaActivityStore(databaseURL: blockedParent.appendingPathComponent("library.sqlite3"))
